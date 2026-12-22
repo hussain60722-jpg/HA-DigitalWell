@@ -1,0 +1,6 @@
+{
+  "name": "HA DigitalWell",
+  "description": "Smart Student Digital Wellbeing & Screen-Time Management Platform with personal usage logging, analytics, wellbeing scoring, and SQLite persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
